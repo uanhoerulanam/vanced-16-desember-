@@ -1,5 +1,12 @@
 {
+  "notif_show": true,
+  "notif_title": "ANXERO OFFICIAL",
+  "notif_message": "Gabung Channel Telegram resmi kami untuk info & update Mod APK terbaru!",
+  "notif_url": "https://t.me/ankraixmotion",
+
   "welcome_show": true,
+  "welcome_force_join": true,
+  "welcome_hide_after_join": false,
   "welcome_title": "ANXERO OFFICIAL",
   "welcome_subtitle": "Anxero Modz",
   "welcome_message": "Terima kasih telah menggunakan mod ini. Gabung ke Channel Telegram resmi kami untuk mendapatkan info & versi Mod APK terbaru!",
@@ -8,13 +15,13 @@
   "welcome_skip": true,
   "welcome_skip_text": "LANJUTKAN",
 
-  "show": true,
+  "show": false,
   "title": "UPDATE TERSEDIA!",
   "subtitle": "Anxero Modz",
   "message": "Versi terbaru telah rilis dengan perbaikan bug dan peningkatan performa. Silakan perbarui aplikasi Anda.",
   "button_text": "UPDATE SEKARANG",
   "url": "https://ankraixmotionlink.vercel.app",
-  "update_paksa": false,
-  "update_nanti": true,
+  "update_paksa": true,
+  "update_nanti": false,
   "nanti_text": "NANTI SAJA"
 }
