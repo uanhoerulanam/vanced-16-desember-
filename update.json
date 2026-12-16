@@ -14,7 +14,7 @@
   "message": "Versi terbaru telah rilis dengan perbaikan bug dan peningkatan performa. Silakan perbarui aplikasi Anda.",
   "button_text": "UPDATE SEKARANG",
   "url": "https://ankraixmotionlink.vercel.app",
-  "update_paksa": true,
-  "update_nanti": false,
+  "update_paksa": false,
+  "update_nanti": true,
   "nanti_text": "NANTI SAJA"
 }
