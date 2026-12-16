@@ -3,5 +3,5 @@
   "title": "Update Tersedia!",
   "message": "Versi terbaru telah rilis dengan perbaikan bug dan peningkatan performa. Silakan perbarui aplikasi Anda.",
   "url": "https://ankraixmotionlink.vercel.app",
-  "cancelable": false
+  "cancelable": true 
 }
