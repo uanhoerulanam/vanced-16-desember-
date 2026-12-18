@@ -15,7 +15,7 @@
   "welcome_skip": true,
   "welcome_skip_text": "NANTI SAJA",
 
-  "show": true,
+  "show": false,
   "title": "UPDATE TERSEDIA!",
   "subtitle": "Anxero Modz",
   "message": "Versi terbaru telah rilis dengan perbaikan bug dan peningkatan performa. Silakan perbarui aplikasi Anda.",
